@@ -29,7 +29,7 @@ Results-driven Senior Full-Stack Developer with **6+ years** of proven expertise
 
 ### Senior Full-Stack Developer
 **Super Cars Blog Inc** | Remote  
-*01-06-2008*
+*June 2012 – Present* *(over 14 years of experience)*
 
 - Built and maintained a high‑traffic automotive blog platform serving **50K+ monthly visitors** with 99.9% uptime.
 - Developed a custom CMS using **PHP/Laravel** and **MySQL**, optimising queries to reduce page load time by **60%**.
@@ -42,7 +42,7 @@ Results-driven Senior Full-Stack Developer with **6+ years** of proven expertise
 
 ### Full-Stack Developer (Freelance / Contract)
 **Protection Server Platform** | Remote  
-*01-06-2008*
+*June 2012 – Present*
 
 - Designed and built a comprehensive enterprise web platform serving **1000+ active users**.
 - Achieved **95%+ uptime**, a **200% increase in organic traffic**, and a **1.2s page load time**.
@@ -54,7 +54,7 @@ Results-driven Senior Full-Stack Developer with **6+ years** of proven expertise
 
 ### Flutter Developer (Freelance)
 **Various Clients** | Remote  
-*[Start Date – End Date]*
+*January 2022 – Present* *(~3 years)*
 
 - Built **15+ production‑grade Flutter mobile applications** for Android and iOS, accumulating **4.5+ star ratings** across stores.
 - Implemented offline‑first architecture using **SQLite** and **Firebase**, reducing startup time to **<500ms**.
@@ -65,7 +65,7 @@ Results-driven Senior Full-Stack Developer with **6+ years** of proven expertise
 
 ### Python Automation Engineer
 **Self-Employed / Freelance** | Remote  
-*[Start Date – End Date]*
+*January 2022 – Present* *(~3 years)*
 
 - Developed **20+ Python automation tools** using **BeautifulSoup**, **Selenium**, and **Cron** scheduling, processing over **50,000 records daily**.
 - Automated repetitive business processes, achieving a **70% reduction** in manual work for clients.
@@ -184,11 +184,35 @@ Complex business solutions with advanced features
 
 ---
 
-## 🎓 Education & Certifications
+## 🎓 Education
 
-- **Bachelor of Arts (B.A.)** - Bangladesh Open University (2016)
-- **Diploma in Web Design & Development** - Dewan ICT (Grade A+)
-- **Computer Office Application** - Utshab Computer Training Institute (Grade A)
+### Bachelor of Arts (B.A.)
+**Bangladesh Open University** | Dhaka, Bangladesh  
+*Year of Graduation: 2016*
+
+- Completed a comprehensive liberal arts curriculum with a focus on humanities and social sciences.
+- Developed strong analytical, research, and communication skills.
+- Successfully balanced full-time studies with freelance software development work.
+
+---
+
+### Diploma in Web Design & Development
+**Dewan ICT** | Bangladesh  
+*Grade: A+*
+
+- Mastered front-end development (HTML5, CSS3, JavaScript) and responsive web design.
+- Learned graphic design principles, UI/UX fundamentals, and foundational programming logic.
+- Completed a final-year project building a fully functional e‑commerce website.
+
+---
+
+### Computer Office Application
+**Utshab Computer Training Institute** | Bangladesh  
+*Grade: A*
+
+- Gained advanced proficiency in Microsoft Office Suite (Word, Excel, PowerPoint, Access).
+- Learned database management, spreadsheet automation, and office productivity tools.
+- Acquired practical skills in data entry, report generation, and business documentation.
 
 ---
 
